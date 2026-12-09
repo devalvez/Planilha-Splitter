@@ -60,8 +60,7 @@ planilha_splitter/
 ## 👨‍💻 Desenvolvido por
 
 **Wesley A. Alves**  
-Web Dev FullStack | Open Source Enthusiast  
-📧 [contato@wesleyalvesdev.com](mailto:contato@wesleyalvesdev.com)  
+Web Dev FullStack | Open Source Enthusiast 
 🌐 [www.wesleyalvesdev.com](http://www.wesleyalvesdev.com)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&color=3b8ed0)](https://github.com/devalvez)
